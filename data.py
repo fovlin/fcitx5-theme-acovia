@@ -1,3 +1,4 @@
+# color_list = { color_name: hex_code }
 color_list = {
     "red":   "#6f0000",
     "gold":  "#7f5f00",
@@ -8,11 +9,13 @@ color_list = {
     "pink":  "#8f004f"
 }
 
+# panal_color = { background_color, border_color, font_color }
 panel_color = {
     "dark": ("#1a1a1a", "#4a4a4a", "#ffffff"),
     "light": ("#efefef", "#afafaf", "#000000")
 }
 
+# style = ( radius, panal_border_size )
 style = (12, 1)
 
 
